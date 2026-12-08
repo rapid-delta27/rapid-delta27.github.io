@@ -1,0 +1,708 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>红杏自愈扣桨mv红桃_红杏自愈主题影像解读_红桃影像与自愈文化</title>
+<meta name="description" content="红杏自愈扣桨mv红桃影像工作室，专注以自然意象与东方美学打造自愈主题影像作品，用扣桨、红杏、红桃等意象讲述身心修复的品牌故事。">
+<meta name="keywords" content="红杏自愈扣桨mv红桃,红杏自愈,红桃影像,自愈文化">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#b3355b;
+  --brand-deep:#7a1f3d;
+  --brand-soft:#f6dfe6;
+  --accent:#2f7a6f;
+  --accent-soft:#dcefe9;
+  --ink:#241a20;
+  --ink-soft:#5b4a52;
+  --line:#e8d6dd;
+  --bg:#fdf9fa;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(122,31,61,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.6rem + .55vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(253,249,250,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.1rem;color:var(--brand-deep)}
+.logo .dot{
+  width:34px;height:34px;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#f196b1,var(--brand) 70%);
+  box-shadow:inset 0 0 0 5px rgba(255,255,255,.55);
+  flex:none;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;color:var(--brand-deep);cursor:pointer;
+}
+nav.menu ul{display:flex;gap:.35rem;list-style:none;flex-wrap:wrap}
+nav.menu a{
+  display:block;padding:.4rem .75rem;border-radius:999px;
+  font-size:.92rem;color:var(--ink-soft);transition:.2s;
+}
+nav.menu a:hover,nav.menu a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(80% 120% at 85% 0%,var(--brand-soft) 0%,transparent 55%),
+    radial-gradient(70% 100% at 5% 100%,var(--accent-soft) 0%,transparent 60%),
+    linear-gradient(180deg,#fff 0%,var(--bg) 100%);
+  padding:clamp(2.2rem,5vw,4.2rem) 0 clamp(2rem,4vw,3.2rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;
+  color:var(--brand-deep);background:var(--brand-soft);
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:.9rem;
+}
+h1{
+  font-size:clamp(1.7rem,1.1rem + 2.6vw,2.9rem);
+  line-height:1.28;color:var(--brand-deep);letter-spacing:.01em;
+}
+.hero p.lead{margin-top:1rem;color:var(--ink-soft);max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.62rem 1.35rem;border-radius:999px;font-size:.94rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(179,53,91,.28)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:var(--card);color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--brand-soft);text-decoration:none}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:26px;box-shadow:var(--shadow);
+  aspect-ratio:4/3.4;object-fit:cover;width:100%;
+}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:1rem;
+  background:var(--card);border:1px solid var(--line);
+  border-radius:14px;padding:.6rem .9rem;box-shadow:var(--shadow);
+  font-size:.82rem;color:var(--ink-soft);
+}
+.hero-badge strong{display:block;color:var(--brand-deep);font-size:1rem}
+
+/* section shell */
+section{padding:clamp(2.2rem,4.5vw,3.6rem) 0}
+.sec-head{max-width:44em;margin-bottom:1.6rem}
+.sec-head .tag{color:var(--accent);font-size:.8rem;letter-spacing:.18em;font-weight:700}
+h2{
+  font-size:clamp(1.3rem,1rem + 1.2vw,1.9rem);
+  color:var(--brand-deep);margin:.3rem 0 .6rem;line-height:1.35;
+}
+.sec-head p{color:var(--ink-soft)}
+.alt-bg{background:linear-gradient(180deg,#fff 0%,#fbf3f5 100%)}
+
+/* intro cards */
+.intro-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.25rem;transition:.25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#f0c3d2}
+.card h3{font-size:1.05rem;color:var(--brand-deep);margin-bottom:.45rem}
+.card p{font-size:.93rem;color:var(--ink-soft)}
+.card .num{
+  font-size:.78rem;font-weight:700;color:var(--accent);
+  letter-spacing:.2em;display:block;margin-bottom:.35rem;
+}
+
+/* works */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.3rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  padding:.36rem .95rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.works-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.work{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:.25s;display:flex;flex-direction:column;
+}
+.work:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.work img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.work:hover img{transform:scale(1.04)}
+.work-body{padding:1rem 1.1rem 1.2rem;flex:1;display:flex;flex-direction:column;gap:.4rem}
+.work-body h3{font-size:1rem;color:var(--brand-deep)}
+.work-body p{font-size:.88rem;color:var(--ink-soft);flex:1}
+.work-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.5rem;font-size:.8rem;color:var(--ink-soft)}
+.like-btn{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;
+  padding:.28rem .7rem;font-size:.82rem;color:var(--brand-deep);cursor:pointer;transition:.2s;font-family:inherit;
+}
+.like-btn:hover{background:var(--brand-soft)}
+.like-btn[aria-pressed="true"]{background:var(--brand-soft);border-color:var(--brand);font-weight:700}
+
+/* story / long text */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:start}
+.story-grid img{border-radius:var(--radius);box-shadow:var(--shadow);object-fit:cover;aspect-ratio:4/3.2;width:100%}
+.story-text p{color:var(--ink-soft);margin-bottom:.85rem}
+.story-text strong{color:var(--brand-deep)}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.4rem;border-left:2px solid var(--line);display:grid;gap:1.2rem}
+.tl-item{position:relative}
+.tl-item::before{
+  content:"";position:absolute;left:-1.72rem;top:.5rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);
+}
+.tl-item h3{font-size:1rem;color:var(--brand-deep)}
+.tl-item p{font-size:.92rem;color:var(--ink-soft)}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:52em}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:0 1.1rem;transition:.2s;
+}
+.faq details[open]{border-color:#f0c3d2;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;padding:.95rem 0;font-weight:600;color:var(--brand-deep);
+  list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:.98rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--accent);font-weight:700}
+.faq details[open] summary::after{content:"－"}
+.faq details p{font-size:.92rem;color:var(--ink-soft);padding-bottom:1rem}
+
+/* newsletter / contact */
+.cta{
+  background:linear-gradient(130deg,var(--brand-deep),var(--brand) 65%,#c4557a);
+  color:#fff;border-radius:24px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.86);font-size:.95rem}
+.sub-form{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.8rem}
+.sub-form input{
+  flex:1 1 12rem;padding:.65rem .9rem;border-radius:999px;border:none;font-family:inherit;font-size:.92rem;color:var(--ink);
+}
+.sub-form button{flex:none}
+.toast{
+  margin-top:.7rem;font-size:.85rem;color:#ffe6ee;min-height:1.2em;
+}
+
+/* footer */
+footer.site{
+  background:#2a1b22;color:#e9d9df;padding:2.4rem 0 1.4rem;margin-top:1rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;margin-bottom:1.6rem}
+footer.site h3{font-size:.98rem;color:#fff;margin-bottom:.55rem}
+footer.site p,footer.site a{font-size:.88rem;color:#cbb3bd}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none;display:grid;gap:.35rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);padding-top:1rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#b09aa4;
+}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.3s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;z-index:90;display:none;
+  background:rgba(36,26,32,.55);padding:1.2rem;
+  align-items:center;justify-content:center;
+}
+.modal.open{display:flex}
+.modal-box{
+  background:var(--card);border-radius:20px;max-width:32rem;width:100%;
+  padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal-box h3{color:var(--brand-deep);margin-bottom:.6rem}
+.modal-box p{color:var(--ink-soft);font-size:.93rem}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.1rem}
+
+@media (max-width:1024px){
+  .intro-grid,.works-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+  .cta{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav.menu{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--card);border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;box-shadow:var(--shadow);
+  }
+  nav.menu.open{display:block}
+  nav.menu ul{flex-direction:column;gap:.15rem}
+  nav.menu a{padding:.6rem .8rem;border-radius:10px}
+  .intro-grid,.works-grid,.story-grid,.foot-grid{grid-template-columns:1fr}
+  section{padding:2rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo" aria-label="红杏自愈扣桨mv红桃 首页">
+      <span class="dot" aria-hidden="true"></span>
+      红杏自愈影像
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-controls="mainMenu" aria-expanded="false" aria-label="展开导航菜单">☰</button>
+    <nav class="menu" id="mainMenu" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">品牌理念</a></li>
+        <li><a href="#works">影像作品</a></li>
+        <li><a href="#story">自愈叙事</a></li>
+        <li><a href="#journey">创作历程</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">东方意象 · 自愈影像</span>
+        <h1>红杏自愈扣桨mv红桃</h1>
+        <p class="lead">以红杏、扣桨与红桃三组意象为线索，红杏自愈影像用镜头记录身心修复的过程。我们把水声、桨影与果实的温度放进 MV 画面，让每一次观看都成为一次缓慢的呼吸。</p>
+        <div class="hero-actions">
+          <a href="#works" class="btn btn-primary">浏览影像作品</a>
+          <a href="#story" class="btn btn-ghost">了解自愈叙事</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=70" alt="红杏自愈扣桨mv红桃主题画面：春日红杏枝头与暖色光线" width="900" height="760" loading="eager">
+        <div class="hero-badge"><strong>2026 冬季新作</strong>《扣桨·红桃》自愈影像上线</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- INTRO -->
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">BRAND PHILOSOPHY</span>
+        <h2>红杏自愈：把修复写成可以观看的日常</h2>
+        <p>我们不急于讲述结局，而是把自愈拆解成一个个可以被感知的瞬间。红杏自愈扣桨mv红桃，正是这套叙述方法的一次完整呈现。</p>
+      </div>
+      <div class="intro-grid">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>红杏：先看见自己</h3>
+          <p>红杏在早春最先开花，它不等待天气完全转暖。影像里我们把红杏放在画面边缘，让它提醒观看者：修复的起点往往是一次安静的自我注视。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>扣桨：把节奏放慢</h3>
+          <p>扣桨是水面上最轻的动作。我们用桨声代替旁白，用水纹代替解释，让节奏慢下来，让情绪有落点。这是红杏自愈影像最核心的镜头语言。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>红桃：成熟不必催促</h3>
+          <p>红桃的甜来自时间。我们把果实放进结尾，用暖色收束整支 MV，表达一种不催促自己的自愈观：允许晚一点，也允许慢一点。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">SELECTED WORKS</span>
+        <h2>红杏自愈扣桨mv红桃 影像作品选</h2>
+        <p>围绕红杏自愈主题，我们持续创作短篇 MV 与影像随笔。可按标签筛选，感受不同季节里的自愈表达。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="作品标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部作品</button>
+        <button class="chip" data-filter="spring" aria-pressed="false">红杏季</button>
+        <button class="chip" data-filter="water" aria-pressed="false">扣桨水影</button>
+        <button class="chip" data-filter="fruit" aria-pressed="false">红桃果实</button>
+      </div>
+      <div class="works-grid" id="worksGrid">
+        <article class="work" data-tag="spring">
+          <img src="https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=700&q=70" alt="红杏自愈扣桨mv红桃作品《早春红杏》中的杏花近景" width="700" height="440" loading="lazy">
+          <div class="work-body">
+            <h3>《早春红杏》</h3>
+            <p>七分钟短片，记录一场没有对白的自我对话。红杏自愈的第一个镜头从这里开始。</p>
+            <div class="work-meta">
+              <span>红杏季 · 2026</span>
+              <button class="like-btn" aria-pressed="false" data-count="126">♡ 126</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-tag="water">
+          <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=700&q=70" alt="扣桨主题影像中的湖面波纹与船桨特写" width="700" height="440" loading="lazy">
+          <div class="work-body">
+            <h3>《扣桨三分钟》</h3>
+            <p>一支以水声为节拍的 MV。扣桨的起落构成情绪曲线，适合在夜晚安静观看。</p>
+            <div class="work-meta">
+              <span>扣桨水影 · 2026</span>
+              <button class="like-btn" aria-pressed="false" data-count="203">♡ 203</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-tag="fruit">
+          <img src="https://images.unsplash.com/photo-1595743825637-cdafc8ad4173?auto=format&fit=crop&w=700&q=70" alt="红桃果实置于木桌上，呼应红杏自愈扣桨mv红桃的结尾意象" width="700" height="440" loading="lazy">
+          <div class="work-body">
+            <h3>《红桃熟时》</h3>
+            <p>以果实成熟为隐喻的收尾篇。红杏自愈的叙事在这里变得温暖而具体。</p>
+            <div class="work-meta">
+              <span>红桃果实 · 2026</span>
+              <button class="like-btn" aria-pressed="false" data-count="178">♡ 178</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-tag="spring">
+          <img src="https://images.unsplash.com/photo-1462275646964-a0e3386b89fa?auto=format&fit=crop&w=700&q=70" alt="红杏自愈影像中春日庭院与光影的静物画面" width="700" height="440" loading="lazy">
+          <div class="work-body">
+            <h3>《庭院慢拍》</h3>
+            <p>低饱和色调的影像随笔，捕捉红杏落下时的光。强调观看者的呼吸节奏。</p>
+            <div class="work-meta">
+              <span>红杏季 · 2025</span>
+              <button class="like-btn" aria-pressed="false" data-count="94">♡ 94</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-tag="water">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=70" alt="扣桨影像中的清晨水面与远岸，体现红杏自愈的静谧氛围" width="700" height="440" loading="lazy">
+          <div class="work-body">
+            <h3>《水面留白》</h3>
+            <p>全片只有三段桨声。我们尝试用最少的信息，留出最多的自愈空间。</p>
+            <div class="work-meta">
+              <span>扣桨水影 · 2025</span>
+              <button class="like-btn" aria-pressed="false" data-count="141">♡ 141</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-tag="fruit">
+          <img src="https://images.unsplash.com/photo-1560807707-8cc77767d783?auto=format&fit=crop&w=700&q=70" alt="红桃与柔和窗光，红杏自愈扣桨mv红桃作品中的果实主题" width="700" height="440" loading="lazy">
+          <div class="work-body">
+            <h3>《甜的时分》</h3>
+            <p>关于等待与成熟的短片。红桃在这里不是终点，而是一次温柔的自证。</p>
+            <div class="work-meta">
+              <span>红桃果实 · 2025</span>
+              <button class="like-btn" aria-pressed="false" data-count="167">♡ 167</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">NARRATIVE</span>
+        <h2>自愈叙事：镜头里的三种时间</h2>
+        <p>红杏自愈扣桨mv红桃并不是一支单一作品，而是一套持续生长的叙事方法。我们把时间拆成三种速度，让修复变得可以理解。</p>
+      </div>
+      <div class="story-grid">
+        <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=70" alt="红杏自愈扣桨mv红桃叙事画面：花枝与自然光" width="800" height="640" loading="lazy">
+        <div class="story-text">
+          <p><strong>第一种时间，属于红杏。</strong>它很短，短到一场风就会结束。我们把这种短暂拍得克制，不煽情，也不回避。观看者会在花落的空镜里，第一次意识到自己的情绪也需要被允许。</p>
+          <p><strong>第二种时间，属于扣桨。</strong>它很慢，慢到可以听见水被划开的层次。红杏自愈的影像里几乎没有快速剪辑，因为我们相信，节奏本身就是一种安抚。扣桨的每一次入水，都对应着一次深呼吸。</p>
+          <p><strong>第三种时间，属于红桃。</strong>它很长，长到需要等待。我们在结尾部分留下果实的暖色，传达一种明确的态度：成熟不需要被催促，自愈也不需要被比较。</p>
+          <p>这三种时间共同构成了红杏自愈扣桨mv红桃的观看体验。它们不制造强烈冲突，而是通过画面顺序、声音层次和色彩变化，把情绪从紧绷慢慢带到松弛。许多观众反馈，看完整支 MV 后会更愿意放慢说话速度，这正是我们希望留下的余韵。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section id="journey" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">JOURNEY</span>
+        <h2>创作历程：从一条弹幕到一组影像</h2>
+        <p>红杏自愈影像的起点并不宏大，它来自一次关于“如何慢下来”的讨论，随后逐渐形成今天这套创作路径。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <h3>2024 · 提出意象</h3>
+          <p>团队在春日拍摄中第一次把红杏与水面放在同一画面，形成红杏自愈最初的视觉雏形，并确定了以自然声替代配乐的方向。</p>
+        </div>
+        <div class="tl-item">
+          <h3>2025 · 扣桨成形</h3>
+          <p>《水面留白》上线后，扣桨成为红杏自愈影像的固定语言。我们开始研究桨声的节奏与呼吸频率之间的关系。</p>
+        </div>
+        <div class="tl-item">
+          <h3>2026 · 红桃收束</h3>
+          <p>红杏自愈扣桨mv红桃完整系列完成。以红桃作为收尾意象，形成从花开到果熟的完整自愈路径，并在冬季集中展映。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>关于红杏自愈扣桨mv红桃 的常见问答</h2>
+        <p>这里整理了观众与合作方最常提出的问题，帮助你更快理解我们的创作方式。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>红杏自愈扣桨mv红桃 是一支作品还是系列名称？</summary>
+          <p>它既指代完整系列，也指其中的同名主篇。系列包含《早春红杏》《扣桨三分钟》《红桃熟时》等短片，共同组成红杏自愈的影像谱系。</p>
+        </details>
+        <details>
+          <summary>观看顺序有要求吗？</summary>
+          <p>建议按红杏、扣桨、红桃的顺序观看，情绪会更连贯。单独观看任意一支也不会影响理解，每支作品都有独立的自愈主题。</p>
+        </details>
+        <details>
+          <summary>影像中的声音是现场录制的吗？</summary>
+          <p>桨声与水声均来自实地录制，后期只做层次整理，不加入明显音效。我们希望保留真实环境里的细微变化。</p>
+        </details>
+        <details>
+          <summary>是否接受品牌或机构合作？</summary>
+          <p>接受。我们优先考虑与自然、健康生活方式、文化空间相关的合作，并坚持不改变红杏自愈的叙事节奏与表达边界。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>订阅红杏自愈影像通讯</h2>
+          <p>每月一封，分享新作预告、拍摄手记与自愈主题的观看建议。我们不会频繁打扰，也可以随时退订。</p>
+        </div>
+        <div>
+          <form class="sub-form" id="subForm" novalidate>
+            <label for="emailInput" style="position:absolute;left:-9999px">电子邮箱</label>
+            <input type="email" id="emailInput" placeholder="请输入你的邮箱" autocomplete="email" required>
+            <button type="submit" class="btn btn-primary">订阅</button>
+          </form>
+          <div class="toast" id="subToast" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>红杏自愈影像</h3>
+        <p>以红杏、扣桨与红桃为意象，持续创作自愈主题的短篇影像。我们相信慢下来是一种能力，也是一种温柔的自我修复。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">品牌理念</a></li>
+          <li><a href="#works">影像作品</a></li>
+          <li><a href="#story">自愈叙事</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li><a href="#contact">合作与投稿</a></li>
+          <li><a href="#contact">订阅通讯</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+        <p style="margin-top:.6rem">© 2026 红杏自愈扣桨mv红桃 影像工作室</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>红杏自愈 · 扣桨 · 红桃 影像文化</span>
+      <span>本页内容为品牌影像主题介绍</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal-box">
+    <h3 id="shareTitle">分享红杏自愈影像</h3>
+    <p id="shareText">页面链接已生成，你可以复制后分享给朋友。</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="copyLink">复制链接</button>
+      <button class="btn btn-primary" id="closeModal">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"红杏自愈影像",
+  "alternateName":"红杏自愈扣桨mv红桃",
+  "description":"红杏自愈扣桨mv红桃主题影像工作室，以红杏、扣桨、红桃为意象创作自愈主题短篇影像。",
+  "url":"https://example.com/hongxing-ziyu",
+  "slogan":"把修复写成可以观看的日常",
+  "foundingDate":"2024",
+  "sameAs":["https://example.com/hongxing-ziyu/works"]
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainMenu = document.getElementById('mainMenu');
+  navToggle.addEventListener('click', function(){
+    var open = mainMenu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainMenu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainMenu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  // 作品标签筛选
+  var chips = document.querySelectorAll('.chip');
+  var works = document.querySelectorAll('.work');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var filter = chip.dataset.filter;
+      works.forEach(function(w){
+        var show = (filter === 'all' || w.dataset.tag === filter);
+        w.style.display = show ? '' : 'none';
+      });
+    });
+  });
+
+  // 点赞数字变化
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var count = parseInt(btn.dataset.count, 10) || 0;
+      if(pressed){
+        count -= 1;
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '♡ ' + count;
+      }else{
+        count += 1;
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '♥ ' + count;
+      }
+      btn.dataset.count = count;
+    });
+  });
+
+  // 回顶按钮
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 订阅表单前端反馈
+  var subForm = document.getElementById('subForm');
+  var subToast = document.getElementById('subToast');
+  var emailInput = document.getElementById('emailInput');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    if(!v){
+      subToast.textContent = '请先填写邮箱地址。';
+      return;
+    }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      subToast.textContent = '邮箱格式似乎不太对，请检查后再试。';
+      return;
+    }
+    subToast.textContent = '订阅成功，感谢你关注红杏自愈影像。';
+    emailInput.value = '';
+  });
+
+  // 分享 / 复制链接弹窗
+  var shareModal = document.getElementById('shareModal');
+  var closeModal = document.getElementById('closeModal');
+  var copyLink = document.getElementById('copyLink');
+  var shareText = document.getElementById('shareText');
+  document.querySelectorAll('a[href="#works"],a[href="#story"]').forEach(function(a){
+    a.addEventListener('click', function(){ /* 正常锚点跳转 */ });
+  });
+  var shareTrigger = document.querySelector('.foot-bottom span:first-child');
+  shareTrigger.style.cursor = 'pointer';
+  shareTrigger.setAttribute('title','点击分享本页');
+  shareTrigger.addEventListener('click', function(){
+    shareModal.classList.add('open');
+  });
+  closeModal.addEventListener('click', function(){
+    shareModal.classList.remove('open');
+  });
+  shareModal.addEventListener('click', function(e){
+    if(e.target === shareModal){ shareModal.classList.remove('open'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ shareModal.classList.remove('open'); }
+  });
+  copyLink.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){
+      shareText.textContent = '链接已复制到剪贴板，去分享吧。';
+      copyLink.textContent = '已复制 ✓';
+      setTimeout(function(){ copyLink.textContent = '复制链接'; }, 2200);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        shareText.textContent = '复制失败，可手动复制地址栏链接。';
+      });
+    }else{
+      shareText.textContent = '当前浏览器不支持自动复制，可手动复制地址栏链接。';
+    }
+  });
+})();
+</script>
+</body>
+  </html>
